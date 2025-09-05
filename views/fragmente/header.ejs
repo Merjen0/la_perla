@@ -1,0 +1,56 @@
+<header>
+     <div class="letter-container">
+     <span class="big-letter">La perla</span>
+     <span class="hidden-text">Momentos de amor </span>
+</div>
+<!-- Mobil Overlay -->
+<div class="overlay" id="overlay"></div>
+<!-- Hamburger -->
+<div class="hamburger" id="hamburger">
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+
+<!-- Menü -->
+<nav id="navMenu">
+  <ul>
+    <li><a href="#acasa">Acasă</a></li>
+    <li><a href="#salon-decor">Salon & Decor</a></li>
+    <li><a href="#catering">Catering</a></li>
+    <li><a href="#logistica-oaspeti">Logistică & Oaspeți</a></li>
+    <li><a href="#muzica">Muzică</a></li>
+    <li><a href="#cabine-galerie">Cabine foto & Galerie</a></li>
+    <li><a href="#papetarie">Papetărie</a></li>
+    <li><a href="#special-services">Servicii Speciale (Nuntă)</a></li>
+  </ul>
+</nav>
+
+<!-- Overlay (mobil için) -->
+<div class="overlay" id="overlay"></div>
+
+<!-- JS kodu -->
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const navMenu = document.getElementById('navMenu');
+  const overlay = document.getElementById('overlay');
+
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    navMenu.classList.toggle('active');
+    overlay.classList.toggle('active');
+  });
+
+  overlay.addEventListener('click', () => {
+    hamburger.classList.remove('active');
+    navMenu.classList.remove('active');
+    overlay.classList.remove('active');
+  });
+</script>
+<!-- Sayfanın en üstüne dönmek için buton -->
+<a href="#top" class="triangle-link">Top</a>
+
+<!-- Sayfanın en üstüne id verelim -->
+<div id="top"></div>
+
+</header>
